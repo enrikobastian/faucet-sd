@@ -1,10 +1,25 @@
-FAUCET6 | update 2026-12-20 00:43:30
-total wallet: 1000 | klaim OK: 258 | gagal: 81 | FLOP masuk: 1290.00 | hari ini: 50 OK
+FAUCET6 | update 2026-12-20 00:45:47
+total wallet: 1000 | klaim OK: 265 | gagal: 82 | FLOP masuk: 1325.00 | hari ini: 57 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:45  roupakasderbal          [SUKSES]  +5 FLOP  | 206s
+      bukti: https://testnet.flopscan.io/transactions/0x4ebfe51a33e2ae5defc41cd9b13d5008ab2c27687d5274f84cf817097f5cc432
+  12-20 00:45  oleksandrrespublika     [SUKSES]  +5 FLOP  | 143s
+      bukti: https://testnet.flopscan.io/transactions/0x8b2aa14428bcd5dcf7f0280fd39546e1c57856a635b754f0447d41dc9710b199
+  12-20 00:45  bamideleionut           [SUKSES]  +5 FLOP  | 496s
+      bukti: https://testnet.flopscan.io/transactions/0xbd6bd32fa4e24cfbb2c580f0cb1742d934c6bb0823b4d66cb90e7bf372548215
+  12-20 00:45  cenancalderdale         [SUKSES]  +5 FLOP  | 537s
+      bukti: https://testnet.flopscan.io/transactions/0x56a0ff632ba8a98d35629d035be1b8d4b5468d53e34c8a08fef7d35cf58dd8d0
+  12-20 00:45  ombasasenegal           [SUKSES]  +5 FLOP  | 205s
+      bukti: https://testnet.flopscan.io/transactions/0x32a51e09f88b8234999d2b90eaeaeaf0ea5b54369cf9b1cab99a23993aa1a552
+  12-20 00:45  aklanmoricova           [SUKSES]  +5 FLOP  | 204s
+      bukti: https://testnet.flopscan.io/transactions/0x32a51e09f88b8234999d2b90eaeaeaf0ea5b54369cf9b1cab99a23993aa1a552
+  12-20 00:44  drakefynwy              [SUKSES]  +5 FLOP  | 205s
+      bukti: https://testnet.flopscan.io/transactions/0x4c47a702e1feeb4f0a90554f1722bccc70ab1da93b17b4c2c7ae28d9e82af3ba
+  12-20 00:43  prmodzabarnii           [GAGAL]  maks percobaan  | 1136s
   12-20 00:43  clippertonayesha        [SUKSES]  +5 FLOP  | 87s
       bukti: https://testnet.flopscan.io/transactions/0x1e0dd59aef2a4f5e5927c3d5d9a59c1f2cacf072035d8cee62c7a9c12f38b3ce
   12-20 00:42  zhuravelbutuanon        [SUKSES]  +5 FLOP  | 361s
