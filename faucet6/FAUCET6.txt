@@ -1,10 +1,19 @@
-FAUCET6 | update 2026-12-20 00:34:49
-total wallet: 1000 | klaim OK: 245 | gagal: 70 | FLOP masuk: 1225.00 | hari ini: 37 OK
+FAUCET6 | update 2026-12-20 00:37:01
+total wallet: 1000 | klaim OK: 248 | gagal: 73 | FLOP masuk: 1240.00 | hari ini: 40 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:36  goffinetgafraigh        [GAGAL]  maks percobaan  | 27s
+  12-20 00:36  khatriblowick           [SUKSES]  +5 FLOP  | 819s
+      bukti: https://testnet.flopscan.io/transactions/0xdc4eb99b48385e8cf994ddf22d637dce2171492196f0bfcac0ba879321778bfb
+  12-20 00:36  cliffbunak              [SUKSES]  +5 FLOP  | 804s
+      bukti: https://testnet.flopscan.io/transactions/0xd8af957a8d840753ca44c53287337dfa31a066b9254df02ceeeb857ade4ecbe0
+  12-20 00:36  solhildurbykova         [GAGAL]  … try 11: the faucet is busy (capacity full); about 7 more minutes...  | 743s
+  12-20 00:36  brmnsileibi             [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 301s
+  12-20 00:35  giesstrupp              [SUKSES]  +5 FLOP  | 269s
+      bukti: https://testnet.flopscan.io/transactions/0x3cbbf99a77a12504f4f377f1ac9a34e1c6993f6e88e761910b8c7dd8c432fc6f
   12-20 00:33  bolandzebulon           [GAGAL]  … try 13: the faucet is busy (capacity full); about 5 more minutes...  | 825s
   12-20 00:33  adigegustaaf            [GAGAL]  … try 12: the faucet is busy (capacity full); about 7 more minutes...  | 781s
   12-20 00:33  martineaucengiz         [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 370s
@@ -118,10 +127,3 @@ terbaru di atas | bukti = tautan FLOPScan
   12-18 12:32  mkhlwfzuzemberk         [GAGAL]  … try 5: the faucet is busy (capacity full); about 25 more minutes...  | 1004s
   12-18 12:31  barraqmoletai           [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 2583s
   12-18 12:06  kaninuwabeate           [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 958s
-  12-18 12:05  polubiarakide           [GAGAL]  … try 1: the faucet is busy (capacity full); about 29 more minutes...  | 2220s
-  12-18 12:02  pierettelalzar          [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 2140s
-  12-18 11:53  bolandzebulon           [SUKSES]  +5 FLOP  | 1211s
-      bukti: https://testnet.flopscan.io/transactions/0xbcb202ab26ccae6ff36da04e2116856375da2aeef31266b642db95fd4ecfb563
-  12-18 11:46  culhanegrechanik        [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 1315s
-  12-18 11:33  marshjaeda              [GAGAL]  … try 3: the faucet is busy (capacity full); about 27 more minutes...  | 907s
-  12-18 11:29  commentnaditsa          [GAGAL]  … try 4: the faucet is busy (capacity full); about 26 more minutes...  | 2880s
