@@ -1,10 +1,17 @@
-FAUCET6 | update 2026-12-20 00:55:14
-total wallet: 1000 | klaim OK: 282 | gagal: 86 | FLOP masuk: 1410.00 | hari ini: 74 OK
+FAUCET6 | update 2026-12-20 00:57:32
+total wallet: 1000 | klaim OK: 283 | gagal: 91 | FLOP masuk: 1415.00 | hari ini: 75 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:57  muokidanfridur          [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 390s
+  12-20 00:56  terjesraaj              [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 346s
+  12-20 00:55  ayoolahendriks          [GAGAL]  maks percobaan  | 1139s
+  12-20 00:55  erbaytwty               [GAGAL]  maks percobaan  | 1138s
+  12-20 00:55  aikkiyaapopxaze         [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 79s
+  12-20 00:55  paccotrantanen          [SUKSES]  +5 FLOP  | 138s
+      bukti: https://testnet.flopscan.io/transactions/0xce5748e023ff58ac1486b05e47ac255e160b054029599a4f567018a0a748de4d
   12-20 00:53  cremonesimahasu         [SUKSES]  +5 FLOP  | 621s
       bukti: https://testnet.flopscan.io/transactions/0xbd5978c1186f4b184e552c5ffd9c594521f217b6b8ca8d926be3029f198abe4f
   12-20 00:52  lolitasassari           [SUKSES]  +5 FLOP  | 651s
