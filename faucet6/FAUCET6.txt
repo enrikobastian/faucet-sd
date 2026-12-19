@@ -1,10 +1,19 @@
-FAUCET6 | update 2026-12-20 00:59:45
-total wallet: 1000 | klaim OK: 287 | gagal: 91 | FLOP masuk: 1435.00 | hari ini: 79 OK
+FAUCET6 | update 2026-12-20 01:01:57
+total wallet: 1000 | klaim OK: 290 | gagal: 94 | FLOP masuk: 1450.00 | hari ini: 82 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 01:01  brunnerzepeda           [SUKSES]  +5 FLOP  | 968s
+      bukti: https://testnet.flopscan.io/transactions/0xb7efd21ba0a794597906b2427fe70864bc8bb1d427427a600a94e3684660fa43
+  12-20 01:01  mhaadebhaiphong         [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-20 01:01  pilipenkoikaranggal     [SUKSES]  +5 FLOP  | 207s
+      bukti: https://testnet.flopscan.io/transactions/0x3281fee08ea652a4ad90f5d5d5354c1a5618818b014b33e2ac778a54697d22b8
+  12-20 01:00  beylermukhymr           [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 263s
+  12-20 01:00  treieromok              [SUKSES]  +5 FLOP  | 233s
+      bukti: https://testnet.flopscan.io/transactions/0x576f05ac30047ef07f139c0e7fa9b6932c50b31f24f1336bee986354e6a4ce16
+  12-20 00:59  leonidasarsovska        [GAGAL]  … try 6: the faucet is busy (capacity full); about 13 more minutes...  | 438s
   12-20 00:59  amletobakraze           [SUKSES]  +5 FLOP  | 189s
       bukti: https://testnet.flopscan.io/transactions/0x666e57430923b606c73e45a39a1bf79e0f78a9ab428e1c99abddb147e62abc8c
   12-20 00:59  sigfinnurcerknica       [SUKSES]  +5 FLOP  | 535s
