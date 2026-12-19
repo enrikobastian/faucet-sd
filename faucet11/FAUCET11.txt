@@ -1,10 +1,19 @@
-FAUCET11 | update 2026-12-20 01:44:54
-total wallet: 1000 | klaim OK: 262 | gagal: 78 | FLOP masuk: 1310.00 | hari ini: 6 OK
+FAUCET11 | update 2026-12-20 01:47:50
+total wallet: 1000 | klaim OK: 266 | gagal: 79 | FLOP masuk: 1330.00 | hari ini: 10 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet11
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 01:47  horadgullberg           [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 393s
+  12-20 01:47  faniadanelia            [SUKSES]  +5 FLOP  | 381s
+      bukti: https://testnet.flopscan.io/transactions/0xa504887990f3ba1b6753d41a040901563e82cf46cfbefb0277843296ef973bc3
+  12-20 01:46  sundayatanur            [SUKSES]  +5 FLOP  | 348s
+      bukti: https://testnet.flopscan.io/transactions/0x62ba02fed68c9859130649f3b0875949d5cf63971f9d744e12581b788ba2ef8a
+  12-20 01:45  sinicahuabogadi         [SUKSES]  +5 FLOP  | 836s
+      bukti: https://testnet.flopscan.io/transactions/0xe44c34258ab39028b3ded1ad860099b817ae0d4f6f6bd9a52dbd0fe3393359d6
+  12-20 01:45  jochummardis            [SUKSES]  +5 FLOP  | 310s
+      bukti: https://testnet.flopscan.io/transactions/0xf5acb5f59e1e52ce7d1f7824b4d02f75c82fe80860f9587b9d32772fd976750f
   12-20 01:43  pdmaavtiikobelt         [SUKSES]  +5 FLOP  | 348s
       bukti: https://testnet.flopscan.io/transactions/0x9e0e5cf939a875ba3f6e5824b85f5b5cce9fda72a6563b8090963f6bf1300aee
   12-20 01:43  hobancakchiquel         [SUKSES]  +5 FLOP  | 708s
@@ -121,11 +130,3 @@ terbaru di atas | bukti = tautan FLOPScan
       bukti: https://testnet.flopscan.io/transactions/0x49d3e85c9ff83bac924ff632514ceb1ac6c4483edd04a50581651fcedc833f82
   12-18 16:34  plzenpttuaa             [SUKSES]  +5 FLOP  | 291s
       bukti: https://testnet.flopscan.io/transactions/0x5bf445d9da565c39d60040e8f8c4e09b4c7f09145cd687c3d58e59d673c4b728
-  12-18 16:34  tatarovakrievins        [SUKSES]  +5 FLOP  | 703s
-      bukti: https://testnet.flopscan.io/transactions/0x5bf445d9da565c39d60040e8f8c4e09b4c7f09145cd687c3d58e59d673c4b728
-  12-18 16:34  patricklandin           [SUKSES]  +5 FLOP  | 675s
-      bukti: https://testnet.flopscan.io/transactions/0x81fed315ff9d71702acb3ba86dece8c2fa918325500b18b91e170f8d3851e95a
-  12-18 16:33  miletickroker           [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 358s
-  12-18 16:32  lemayiankaruwali        [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 143s
-  12-18 16:30  faloyesuruaha           [SUKSES]  +5 FLOP  | 133s
-      bukti: https://testnet.flopscan.io/transactions/0x7b89e6dc5c0769793d1e97baf333b9e2a12416e642825b62c3b5ea698377df14
