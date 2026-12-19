@@ -1,10 +1,24 @@
-FAUCET6 | update 2026-12-20 00:50:20
-total wallet: 1000 | klaim OK: 273 | gagal: 86 | FLOP masuk: 1365.00 | hari ini: 65 OK
+FAUCET6 | update 2026-12-20 00:52:54
+total wallet: 1000 | klaim OK: 280 | gagal: 86 | FLOP masuk: 1400.00 | hari ini: 72 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:52  zuravljovandresen       [SUKSES]  +5 FLOP  | 89s
+      bukti: https://testnet.flopscan.io/transactions/0x3c8f6e92764727a260ddab8619f2bb07453dea3cdbd7c206dc03063ec5bc983b
+  12-20 00:52  lnkranzvaigzne          [SUKSES]  +5 FLOP  | 145s
+      bukti: https://testnet.flopscan.io/transactions/0x7d80b74f620655df92acabc89ea8ce27b6d7089cc68421d65845e3da9d8951a9
+  12-20 00:51  dijkmansint             [SUKSES]  +5 FLOP  | 432s
+      bukti: https://testnet.flopscan.io/transactions/0x5e8c5425162dd7aa87f139330e393a8c5076ed90e2ea63f0c77e584556721612
+  12-20 00:51  verboomabate            [SUKSES]  +5 FLOP  | 514s
+      bukti: https://testnet.flopscan.io/transactions/0x2bc3a302e9dae7377ad32df3096b5b1413caf865321d8e617889c24587e4d5df
+  12-20 00:51  mkhlwfzuzemberk         [SUKSES]  +5 FLOP  | 312s
+      bukti: https://testnet.flopscan.io/transactions/0x2bc3a302e9dae7377ad32df3096b5b1413caf865321d8e617889c24587e4d5df
+  12-20 00:50  commentnaditsa          [SUKSES]  +5 FLOP  | 318s
+      bukti: https://testnet.flopscan.io/transactions/0x2bc3a302e9dae7377ad32df3096b5b1413caf865321d8e617889c24587e4d5df
+  12-20 00:50  stoletkavebjorg         [SUKSES]  +5 FLOP  | 281s
+      bukti: https://testnet.flopscan.io/transactions/0x4b6511a2ccaeb46a465fc89b8c846316ce08047a857abd358e272b6841998e98
   12-20 00:50  yambetaydydyh           [SUKSES]  +5 FLOP  | 65s
       bukti: https://testnet.flopscan.io/transactions/0x7dd3b3f7c8763329b07087b760546ea819a47a1b8296cbea8a9dce9af08a38b7
   12-20 00:50  keandreyaracuy          [SUKSES]  +5 FLOP  | 164s
