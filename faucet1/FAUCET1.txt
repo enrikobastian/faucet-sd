@@ -1,10 +1,25 @@
-FAUCET1 | update 2026-12-19 18:55:50
-total wallet: 1000 | klaim OK: 245 | gagal: 504 | FLOP masuk: 1250.00 | hari ini: 6 OK
+FAUCET1 | update 2026-12-19 19:00:20
+total wallet: 1000 | klaim OK: 245 | gagal: 519 | FLOP masuk: 1250.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet1
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:59  guntaivrhovec           [GAGAL]  … try 3: the faucet is busy (capacity full); about 16 more minutes...  | 284s
+  12-19 18:59  wynantsmunsee           [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 427s
+  12-19 18:59  nyankoleheryanto        [GAGAL]  … try 10: the faucet is busy (capacity full); about 7 more minutes...  | 754s
+  12-19 18:59  ahaljovanovic           [GAGAL]  maks percobaan  | 43s
+  12-19 18:59  federacijaorlena        [GAGAL]  … try 11: the faucet is busy (capacity full); about 8 more minutes...  | 666s
+  12-19 18:59  anubhbnarkis            [GAGAL]  maks percobaan  | 51s
+  12-19 18:59  fuzaylovmubarak         [GAGAL]  maks percobaan  | 40s
+  12-19 18:58  fgnycetnaa              [GAGAL]  maks percobaan  | 51s
+  12-19 18:58  pamonasubrmnnym         [GAGAL]  maks percobaan  | 135s
+  12-19 18:56  ioneliasouthland        [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 169s
+  12-19 18:56  bhainingivalds          [GAGAL]  … try 12: the faucet is busy (capacity full); about 7 more minutes...  | 809s
+  12-19 18:56  ahaljovanovic           [GAGAL]  maks percobaan  | 146s
+  12-19 18:56  zenagrizzo              [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 260s
+  12-19 18:55  anubhbnarkis            [GAGAL]  maks percobaan  | 157s
+  12-19 18:55  gilbertmahdiev          [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
   12-19 18:55  fgnycetnaa              [GAGAL]  maks percobaan  | 153s
   12-19 18:55  deividassankuru         [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 530s
   12-19 18:54  wellensboikin           [GAGAL]  maks percobaan  | 101s
