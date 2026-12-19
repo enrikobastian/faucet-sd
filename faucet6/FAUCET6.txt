@@ -1,10 +1,26 @@
-FAUCET6 | update 2026-12-20 00:41:18
-total wallet: 1000 | klaim OK: 251 | gagal: 79 | FLOP masuk: 1255.00 | hari ini: 43 OK
+FAUCET6 | update 2026-12-20 00:43:30
+total wallet: 1000 | klaim OK: 258 | gagal: 81 | FLOP masuk: 1290.00 | hari ini: 50 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:43  clippertonayesha        [SUKSES]  +5 FLOP  | 87s
+      bukti: https://testnet.flopscan.io/transactions/0x1e0dd59aef2a4f5e5927c3d5d9a59c1f2cacf072035d8cee62c7a9c12f38b3ce
+  12-20 00:42  zhuravelbutuanon        [SUKSES]  +5 FLOP  | 361s
+      bukti: https://testnet.flopscan.io/transactions/0xfd9442082d0ee545460ec3b1136ad7c2139aa29a2107a9b3cf571d484cefc1e9
+  12-20 00:42  anmatyerrefratsil       [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-20 00:42  snaatngestel            [SUKSES]  +5 FLOP  | 519s
+      bukti: https://testnet.flopscan.io/transactions/0x1ac743c94b7b532ff823ad6e191e2e3f10cd000806bbbe5bb2febec830790bfc
+  12-20 00:42  averkiidovydas          [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-20 00:42  oxanaorchid             [SUKSES]  +5 FLOP  | 546s
+      bukti: https://testnet.flopscan.io/transactions/0xd2d791caa9f365fa8d2b6753f01dd0656076418c098c7b4f4ab4e8fdcb210ff3
+  12-20 00:41  llobetwolane            [SUKSES]  +5 FLOP  | 603s
+      bukti: https://testnet.flopscan.io/transactions/0x1a85c6e93cf2c52e062b24c61823ed2fd0a343f0dcf10a02aab2a869b5c1df9a
+  12-20 00:41  chileanavrelii          [SUKSES]  +5 FLOP  | 1102s
+      bukti: https://testnet.flopscan.io/transactions/0x7d40c678aaf7dca21e096a3691885def60460ce2d6d89fb86d2481b11fbafe36
+  12-20 00:41  sngraamkuanhua          [SUKSES]  +5 FLOP  | 57s
+      bukti: https://testnet.flopscan.io/transactions/0x7d40c678aaf7dca21e096a3691885def60460ce2d6d89fb86d2481b11fbafe36
   12-20 00:40  barraqmoletai           [SUKSES]  +5 FLOP  | 52s
       bukti: https://testnet.flopscan.io/transactions/0xf1cc51c68cf9a4a7433fc976ceca3412ee21a4eb8a1c947ebc1ff6da0f313cea
   12-20 00:40  plazapelayo             [SUKSES]  +5 FLOP  | 442s
