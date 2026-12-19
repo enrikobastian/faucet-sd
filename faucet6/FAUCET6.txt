@@ -1,10 +1,17 @@
-FAUCET6 | update 2026-12-20 00:14:36
-total wallet: 1000 | klaim OK: 221 | gagal: 47 | FLOP masuk: 1105.00 | hari ini: 13 OK
+FAUCET6 | update 2026-12-20 00:16:58
+total wallet: 1000 | klaim OK: 224 | gagal: 48 | FLOP masuk: 1120.00 | hari ini: 16 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:16  kokaljntotes            [SUKSES]  +5 FLOP  | 900s
+      bukti: https://testnet.flopscan.io/transactions/0xc79718202b212b8d31a962257f813d3dd25d1b5f19e9e2d18f67b7811943666f
+  12-20 00:16  juwallaer               [SUKSES]  +5 FLOP  | 109s
+      bukti: https://testnet.flopscan.io/transactions/0xdf274dd5fe0aaa8fe6c01ce4ff99708d7ea31767f46ce78a8aa53102f308f8ea
+  12-20 00:14  imbaburadeviner         [SUKSES]  +5 FLOP  | 276s
+      bukti: https://testnet.flopscan.io/transactions/0x97ab12ab5b9a3e695ba8e59c3e8e1c12c8ac327a9f3c4d100ba7ac35cb8edad8
+  12-20 00:14  kayelisoloveva          [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 803s
   12-20 00:14  goromcuinn              [GAGAL]  maks percobaan  | 798s
   12-20 00:14  vilakaziamto            [SUKSES]  +5 FLOP  | 142s
       bukti: https://testnet.flopscan.io/transactions/0x9be24fb7111e39a75f0598f569720e6baa741f9da5849c134aa8df54e29d755e
@@ -117,13 +124,3 @@ terbaru di atas | bukti = tautan FLOPScan
       bukti: https://testnet.flopscan.io/transactions/0x2c9f0ce674c68ae77a2284e86206257d821a76848123ac9de8a29afb33aba818
   12-18 04:40  marleighsierra          [GAGAL]  … try 7: the faucet is busy (capacity full); about 23 more minutes...  | 2426s
   12-18 04:10  onditiblanchie          [GAGAL]  … try 7: the faucet is busy (capacity full); about 22 more minutes...  | 1008s
-  12-18 03:55  imronovmintil           [SUKSES]  +5 FLOP  | 3004s
-      bukti: https://testnet.flopscan.io/transactions/0x709b5a3871f67787a491709e94a2c57a00743b324777d62c99889410916b4ca8
-  12-18 03:13  epiegbadebo             [SUKSES]  +5 FLOP  | 953s
-      bukti: https://testnet.flopscan.io/transactions/0x83980f484dd8efeaa97c8471bc01af56d18f015addf24447cd145637d03841ed
-
---- 2026-12-17 ----------------------------------------------
-  12-17 21:43  marshalporter           [SUKSES]  +5 FLOP  | 385s
-      bukti: https://testnet.flopscan.io/transactions/0xf03ebeb13ac8c442d1814d55b2587f9580c7b2b9cd40e554d5aa7ec3b62831bf
-  12-17 21:42  pfeilbrand              [SUKSES]  +5 FLOP  | 312s
-      bukti: https://testnet.flopscan.io/transactions/0x1b713f2406a39da66aa5e91b9ae7644645e267bb768a59b7aa4ed3a9627c7198
