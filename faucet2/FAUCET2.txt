@@ -1,10 +1,21 @@
-FAUCET2 | update 2026-12-19 18:52:32
-total wallet: 1000 | klaim OK: 220 | gagal: 409 | FLOP masuk: 1100.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 18:55:50
+total wallet: 1000 | klaim OK: 220 | gagal: 420 | FLOP masuk: 1100.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:55  arammbalenoir           [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 320s
+  12-19 18:55  mwasaamunawwarah        [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 164s
+  12-19 18:55  bruchemmvuyana          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 178s
+  12-19 18:54  kwenenginancli          [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 502s
+  12-19 18:53  fiannaigharnthor        [GAGAL]  tidak ada jawaban (akan retry)  | 1142s
+  12-19 18:53  gianglittleton          [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 18:52  ddaahgnowni             [GAGAL]  … try 5: the faucet is busy (capacity full); about 14 more minutes...  | 403s
+  12-19 18:52  vigfusyarowilca         [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 483s
+  12-19 18:52  rnyjitlikum             [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 18:52  bergamosuzanne          [GAGAL]  … try 3: the faucet is busy (capacity full); about 16 more minutes...  | 191s
+  12-19 18:52  annibaleavellino        [GAGAL]  … try 7: the faucet is busy (capacity full); about 12 more minutes...  | 497s
   12-19 18:52  onchosibonelo           [GAGAL]  maks percobaan  | 32s
   12-19 18:52  galeanokuchuxize        [GAGAL]  … try 11: the faucet is busy (capacity full); about 7 more minutes...  | 781s
   12-19 18:52  hdhyldungmali           [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 255s
