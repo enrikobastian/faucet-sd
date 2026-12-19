@@ -1,10 +1,16 @@
-FAUCET6 | update 2026-12-20 00:30:30
-total wallet: 1000 | klaim OK: 243 | gagal: 63 | FLOP masuk: 1215.00 | hari ini: 35 OK
+FAUCET6 | update 2026-12-20 00:32:39
+total wallet: 1000 | klaim OK: 244 | gagal: 67 | FLOP masuk: 1220.00 | hari ini: 36 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:31  sepatumishr             [GAGAL]  maks percobaan  | 1110s
+  12-20 00:31  laceynencho             [SUKSES]  +5 FLOP  | 500s
+      bukti: https://testnet.flopscan.io/transactions/0x9f10859b126170c2260a3ac0458bbe274c717788aa6d3293e9cc39222ad5c639
+  12-20 00:31  sherdukpenfjolla        [GAGAL]  maks percobaan  | 1110s
+  12-20 00:31  sitieneiditte           [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 196s
+  12-20 00:30  nyaturumedvedova        [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 337s
   12-20 00:29  amanayezehetner         [SUKSES]  +5 FLOP  | 417s
       bukti: https://testnet.flopscan.io/transactions/0xea118247c31a354f94ed00e7087e47790ffc00cf52598fcc7c1d692598abdb73
   12-20 00:28  estesvlizad             [GAGAL]  maks percobaan  | 38s
@@ -118,8 +124,3 @@ terbaru di atas | bukti = tautan FLOPScan
   12-18 10:59  arsenakebouillon        [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 4839s
   12-18 10:57  filogamoprof            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 4457s
   12-18 10:47  vineyardhezekiah        [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 691s
-  12-18 10:42  caucanotburga           [GAGAL]  … try 3: the faucet is busy (capacity full); about 27 more minutes...  | 901s
-  12-18 10:24  kirillovaarrarnta       [GAGAL]  … try 3: the faucet is busy (capacity full); about 27 more minutes...  | 805s
-  12-18 09:29  kulasblafe              [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 757s
-  12-18 09:16  kazimeprouse            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 1684s
-  12-18 09:13  ayoolahendriks          [GAGAL]  … try 6: the faucet is busy (capacity full); about 24 more minutes...  | 4965s
