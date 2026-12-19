@@ -1,10 +1,17 @@
-FAUCET11 | update 2026-12-20 01:41:49
-total wallet: 1000 | klaim OK: 259 | gagal: 77 | FLOP masuk: 1295.00 | hari ini: 3 OK
+FAUCET11 | update 2026-12-20 01:44:54
+total wallet: 1000 | klaim OK: 262 | gagal: 78 | FLOP masuk: 1310.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet11
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 01:43  pdmaavtiikobelt         [SUKSES]  +5 FLOP  | 348s
+      bukti: https://testnet.flopscan.io/transactions/0x9e0e5cf939a875ba3f6e5824b85f5b5cce9fda72a6563b8090963f6bf1300aee
+  12-20 01:43  hobancakchiquel         [SUKSES]  +5 FLOP  | 708s
+      bukti: https://testnet.flopscan.io/transactions/0x9e0e5cf939a875ba3f6e5824b85f5b5cce9fda72a6563b8090963f6bf1300aee
+  12-20 01:42  ababanrrumukai          [GAGAL]  maks percobaan  | 644s
+  12-20 01:42  koltonjaya              [SUKSES]  +5 FLOP  | 617s
+      bukti: https://testnet.flopscan.io/transactions/0x26ce1dab378438ebcc24e7984040f997e9764e06f0e02f3be40a89c638a26745
   12-20 01:41  kabardianphungula       [GAGAL]  maks percobaan  | 576s
   12-20 01:40  tagizadkepkiriwat       [GAGAL]  … try 5: the faucet is busy (capacity full); about 14 more minutes...  | 563s
   12-20 01:40  wohlmuthimelda          [GAGAL]  maks percobaan  | 553s
@@ -122,11 +129,3 @@ terbaru di atas | bukti = tautan FLOPScan
   12-18 16:32  lemayiankaruwali        [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 143s
   12-18 16:30  faloyesuruaha           [SUKSES]  +5 FLOP  | 133s
       bukti: https://testnet.flopscan.io/transactions/0x7b89e6dc5c0769793d1e97baf333b9e2a12416e642825b62c3b5ea698377df14
-  12-18 16:29  downmatvejev            [SUKSES]  +5 FLOP  | 411s
-      bukti: https://testnet.flopscan.io/transactions/0x44b305601cf4f135c20ef7e2cbf22afc287271b343528813e3800bebabb0a1b5
-  12-18 16:29  euniceoroha             [SUKSES]  +5 FLOP  | 386s
-      bukti: https://testnet.flopscan.io/transactions/0x1f51d0f7a32f9936b74dd799143eaeb24995ab639b4da6849ca01542a7589328
-  12-18 16:29  jilanijespers           [SUKSES]  +5 FLOP  | 361s
-      bukti: https://testnet.flopscan.io/transactions/0x1f51d0f7a32f9936b74dd799143eaeb24995ab639b4da6849ca01542a7589328
-  12-18 16:29  kendramaarten           [SUKSES]  +5 FLOP  | 347s
-      bukti: https://testnet.flopscan.io/transactions/0xdfb745cea73ab7f38e2058f4670f868d70aaa4e1b7e5892f1c657d8f4b332945
