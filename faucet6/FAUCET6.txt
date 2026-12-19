@@ -1,10 +1,19 @@
-FAUCET6 | update 2026-12-20 00:07:30
-total wallet: 1000 | klaim OK: 209 | gagal: 40 | FLOP masuk: 1045.00 | hari ini: 1 OK
+FAUCET6 | update 2026-12-20 00:09:47
+total wallet: 1000 | klaim OK: 213 | gagal: 41 | FLOP masuk: 1065.00 | hari ini: 5 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:09  lafayettephingoshe      [SUKSES]  +5 FLOP  | 486s
+      bukti: https://testnet.flopscan.io/transactions/0x2c5e11b46ede4121ab492e7baea5c9eb581cafcf4c2a2e837f1c3368d6c3f5f0
+  12-20 00:08  muslimshybny            [SUKSES]  +5 FLOP  | 194s
+      bukti: https://testnet.flopscan.io/transactions/0xdcfe4323071dcb68f29005b0882c1bc85d8537b01b1ee629b052efcd6b4c7d07
+  12-20 00:07  mazepaothel             [SUKSES]  +5 FLOP  | 403s
+      bukti: https://testnet.flopscan.io/transactions/0xe522b6faa43b859ff6d468b8a9fd36df9036fb060e6b2066af08b3e5479189a1
+  12-20 00:07  preciousbaarlaa         [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 406s
+  12-20 00:07  puglisirezina           [SUKSES]  +5 FLOP  | 394s
+      bukti: https://testnet.flopscan.io/transactions/0x7b7f4ebf25608551c5de035b5e16d5938923aa5e779f58217cfecd9e3fcda00b
   12-20 00:05  arsenakebouillon        [SUKSES]  +5 FLOP  | 243s
       bukti: https://testnet.flopscan.io/transactions/0xea141b4b1cb078775829bd7c304b801247928a8b3571c10bc02cd4d18b3f4c0d
   12-20 00:04  tayyipanatole           [GAGAL]  maks percobaan  | 207s
@@ -124,13 +133,3 @@ terbaru di atas | bukti = tautan FLOPScan
       bukti: https://testnet.flopscan.io/transactions/0x535283b2c6f576404faf7a48426e56ba29d2d24a8ea0bf051774d7acf4231dbb
   12-17 21:04  kuehnweber              [SUKSES]  +5 FLOP  | 435s
       bukti: https://testnet.flopscan.io/transactions/0x535283b2c6f576404faf7a48426e56ba29d2d24a8ea0bf051774d7acf4231dbb
-  12-17 20:59  soekarnomerdeka         [SUKSES]  +5 FLOP  | 839s
-      bukti: https://testnet.flopscan.io/transactions/0x3eb8176d15e45c5f9a51fd852aeebf120355197a243d81734ebf5da379d19ea0
-  12-17 20:58  commandermakmur         [SUKSES]  +5 FLOP  | 2965s
-      bukti: https://testnet.flopscan.io/transactions/0xf89e26a7a9717de62ce3ccaacecf57a95438686632b86dbec5d5b1619a39b52c
-  12-17 20:57  apexyeoh                [SUKSES]  +5 FLOP  | 4230s
-      bukti: https://testnet.flopscan.io/transactions/0x2d6e53844e5d6c547bb3df8fa67e0c7d71c958e968c7e90333bd93423e354085
-  12-17 20:55  blakeparker             [SUKSES]  +5 FLOP  | 773s
-      bukti: https://testnet.flopscan.io/transactions/0xcc6dd9903343eb272ca1013d65a48c884a389fa757b3279ccada98d483c5898c
-  12-17 20:53  falconmercer            [SUKSES]  +5 FLOP  | 293s
-      bukti: https://testnet.flopscan.io/transactions/0xa794be7ef305a74e37117591ea327f3c6b73a689dcb18bcc199969dc2bf272d6
