@@ -1,10 +1,20 @@
-FAUCET6 | update 2026-12-20 00:12:18
-total wallet: 1000 | klaim OK: 217 | gagal: 45 | FLOP masuk: 1085.00 | hari ini: 9 OK
+FAUCET6 | update 2026-12-20 00:14:36
+total wallet: 1000 | klaim OK: 221 | gagal: 47 | FLOP masuk: 1105.00 | hari ini: 13 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:14  goromcuinn              [GAGAL]  maks percobaan  | 798s
+  12-20 00:14  vilakaziamto            [SUKSES]  +5 FLOP  | 142s
+      bukti: https://testnet.flopscan.io/transactions/0x9be24fb7111e39a75f0598f569720e6baa741f9da5849c134aa8df54e29d755e
+  12-20 00:13  gudfinnurnegeri         [SUKSES]  +5 FLOP  | 325s
+      bukti: https://testnet.flopscan.io/transactions/0x923b4afbdb454e66021dd24eef39bd87668c61c5d56723c67e886cc5affdc324
+  12-20 00:13  viklundukaan            [SUKSES]  +5 FLOP  | 77s
+      bukti: https://testnet.flopscan.io/transactions/0xb064e9590abbc1580752502299e6f0f68159e5bfc631c1f69578d8fafb5a26b2
+  12-20 00:12  wojenakapandey          [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 133s
+  12-20 00:12  jnaabaasause            [SUKSES]  +5 FLOP  | 62s
+      bukti: https://testnet.flopscan.io/transactions/0xa934d72de51746a786a32d32dcef0a8df6dbf518f6f2003163b9967651747715
   12-20 00:11  yurttasaustralia        [SUKSES]  +5 FLOP  | 135s
       bukti: https://testnet.flopscan.io/transactions/0xd5d53c15bb45f41fcd63400e752ef5e8aa4e1ea3a0c5ae2fb5b718a464862bec
   12-20 00:11  iatsoohio               [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 637s
@@ -117,15 +127,3 @@ terbaru di atas | bukti = tautan FLOPScan
       bukti: https://testnet.flopscan.io/transactions/0xf03ebeb13ac8c442d1814d55b2587f9580c7b2b9cd40e554d5aa7ec3b62831bf
   12-17 21:42  pfeilbrand              [SUKSES]  +5 FLOP  | 312s
       bukti: https://testnet.flopscan.io/transactions/0x1b713f2406a39da66aa5e91b9ae7644645e267bb768a59b7aa4ed3a9627c7198
-  12-17 21:40  bonjolpengawal          [SUKSES]  +5 FLOP  | 2463s
-      bukti: https://testnet.flopscan.io/transactions/0xe3be82284f5fe9ad134871aa65671537b8e45595c2c3f4aecf8d5bd419d56e18
-  12-17 21:37  titanng                 [SUKSES]  +5 FLOP  | 3307s
-      bukti: https://testnet.flopscan.io/transactions/0xb7bc68b82c8c82e8b2e99d52fbb9651e6330ac4b633866d977b138f85688d515
-  12-17 21:37  summitong               [SUKSES]  +5 FLOP  | 662s
-      bukti: https://testnet.flopscan.io/transactions/0x57d017bdd8beb34a688cb0403f30a93ccb8cea6fe3dedc37c937ea85978d1541
-  12-17 21:36  sturmherzog             [SUKSES]  +5 FLOP  | 1526s
-      bukti: https://testnet.flopscan.io/transactions/0x6bd3b98a752fefcd6e4cbd98eecaff220bc7291411a6c5c9778bda7e14f51f6d
-  12-17 21:36  bhjmnnteng              [SUKSES]  +5 FLOP  | 1419s
-      bukti: https://testnet.flopscan.io/transactions/0x6ef40bd1b756ad1a9e06518f9e297981265e02bee6cccc96614d153f1af657d2
-  12-17 21:36  konignele               [SUKSES]  +5 FLOP  | 1419s
-      bukti: https://testnet.flopscan.io/transactions/0x6ef40bd1b756ad1a9e06518f9e297981265e02bee6cccc96614d153f1af657d2
