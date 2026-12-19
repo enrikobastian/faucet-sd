@@ -1,10 +1,15 @@
-FAUCET6 | update 2026-12-20 00:32:39
-total wallet: 1000 | klaim OK: 244 | gagal: 67 | FLOP masuk: 1220.00 | hari ini: 36 OK
+FAUCET6 | update 2026-12-20 00:34:49
+total wallet: 1000 | klaim OK: 245 | gagal: 70 | FLOP masuk: 1225.00 | hari ini: 37 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:33  bolandzebulon           [GAGAL]  … try 13: the faucet is busy (capacity full); about 5 more minutes...  | 825s
+  12-20 00:33  adigegustaaf            [GAGAL]  … try 12: the faucet is busy (capacity full); about 7 more minutes...  | 781s
+  12-20 00:33  martineaucengiz         [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 370s
+  12-20 00:32  elemagmungaka           [SUKSES]  +5 FLOP  | 721s
+      bukti: https://testnet.flopscan.io/transactions/0xfcadebf7d25b128452cf17e39c29b9723a9754448589f43f14ed72e54dff6157
   12-20 00:31  sepatumishr             [GAGAL]  maks percobaan  | 1110s
   12-20 00:31  laceynencho             [SUKSES]  +5 FLOP  | 500s
       bukti: https://testnet.flopscan.io/transactions/0x9f10859b126170c2260a3ac0458bbe274c717788aa6d3293e9cc39222ad5c639
@@ -120,7 +125,3 @@ terbaru di atas | bukti = tautan FLOPScan
   12-18 11:46  culhanegrechanik        [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 1315s
   12-18 11:33  marshjaeda              [GAGAL]  … try 3: the faucet is busy (capacity full); about 27 more minutes...  | 907s
   12-18 11:29  commentnaditsa          [GAGAL]  … try 4: the faucet is busy (capacity full); about 26 more minutes...  | 2880s
-  12-18 11:24  kirvalizecanet          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 747s
-  12-18 10:59  arsenakebouillon        [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 4839s
-  12-18 10:57  filogamoprof            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 4457s
-  12-18 10:47  vineyardhezekiah        [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 691s
