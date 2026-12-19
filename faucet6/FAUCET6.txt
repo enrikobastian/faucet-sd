@@ -1,10 +1,24 @@
-FAUCET6 | update 2026-12-20 00:21:30
-total wallet: 1000 | klaim OK: 232 | gagal: 56 | FLOP masuk: 1160.00 | hari ini: 24 OK
+FAUCET6 | update 2026-12-20 00:23:44
+total wallet: 1000 | klaim OK: 238 | gagal: 58 | FLOP masuk: 1190.00 | hari ini: 30 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:23  aatiyrciinnu            [SUKSES]  +5 FLOP  | 400s
+      bukti: https://testnet.flopscan.io/transactions/0xb561be7fd087a557740a5ee4a1c6d773967e4ac0384a80bc9fae20e2271f347f
+  12-20 00:23  uralivainio             [SUKSES]  +5 FLOP  | 102s
+      bukti: https://testnet.flopscan.io/transactions/0x9d8259d0e7d2600d18081464deefacd5fde5fcc2398c13a8c5619074cd1e0f80
+  12-20 00:23  aadhyaheneng            [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 211s
+  12-20 00:23  lakaleisudhaa           [SUKSES]  +5 FLOP  | 496s
+      bukti: https://testnet.flopscan.io/transactions/0xadda5beaf9c61704475822ba57ea535dc1d6d30c397b4c36f3e25f6c5dee0f91
+  12-20 00:22  becharjendekova         [SUKSES]  +5 FLOP  | 89s
+      bukti: https://testnet.flopscan.io/transactions/0xf31ad55d648f8d9e0fef5362b087cf01b128b5471fa31872223cade2c1090582
+  12-20 00:22  iisakkivalman           [SUKSES]  +5 FLOP  | 154s
+      bukti: https://testnet.flopscan.io/transactions/0xf31ad55d648f8d9e0fef5362b087cf01b128b5471fa31872223cade2c1090582
+  12-20 00:22  luhuestay               [SUKSES]  +5 FLOP  | 136s
+      bukti: https://testnet.flopscan.io/transactions/0x28d1e9eadfe2dcae9ee33656907fa0c1938ea57f8946313ca3a2cfc1b89fe521
+  12-20 00:22  fdyyviolet              [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 526s
   12-20 00:21  hadebemnjulaa           [SUKSES]  +5 FLOP  | 113s
       bukti: https://testnet.flopscan.io/transactions/0x91b6bb207c9d2926bce26497691caa6ac1011e0a92b8c992e335739b0a848cd9
   12-20 00:21  khrusapheottarrs        [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 63s
@@ -104,18 +118,3 @@ terbaru di atas | bukti = tautan FLOPScan
   12-18 08:05  hermakudmali            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 321s
   12-18 08:01  dubhlaighmanipur        [GAGAL]  … try 1: the faucet is busy (capacity full); about 30 more minutes...  | 354s
   12-18 08:00  maheswarabetawi         [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 2481s
-  12-18 07:47  gmgeetrans              [GAGAL]  … try 3: the faucet is busy (capacity full); about 28 more minutes...  | 2491s
-  12-18 07:21  punsiriromuald          [SUKSES]  +5 FLOP  | 3954s
-      bukti: https://testnet.flopscan.io/transactions/0xf449b2fd3cf8f95a0a9aca796401b1e51b06cd7ecac7eb571b0fa6e1f4298324
-  12-18 07:21  southwestanthoula       [SUKSES]  +5 FLOP  | 6420s
-      bukti: https://testnet.flopscan.io/transactions/0x215685206b3368684f2b5a8166cb0f1c8fe9a36f6101b093bc9d3e37fca0bd7f
-  12-18 07:06  escuintlapollie         [SUKSES]  +5 FLOP  | 2021s
-      bukti: https://testnet.flopscan.io/transactions/0x42565eefc9b130c4414ba8cf43e1ef132adeb80f8679b4745785ca3a1e041f81
-  12-18 06:58  ipikoverdier            [SUKSES]  +5 FLOP  | 592s
-      bukti: https://testnet.flopscan.io/transactions/0xc03263a6a0f2ab17d03fae300e34ce6399f3ff9ec4d7076ac936c8a507dcb342
-  12-18 06:56  fdyyviolet              [SUKSES]  +5 FLOP  | 1936s
-      bukti: https://testnet.flopscan.io/transactions/0x4978809fb9d29f80361cfe7b58f4cdbf1f32a985c60528103f5755386153982b
-  12-18 06:53  martineaucengiz         [SUKSES]  +5 FLOP  | 3806s
-      bukti: https://testnet.flopscan.io/transactions/0xea1aad31866ecbbf68d587346f4c82bef1e98347ab6ae8f29afe5c120997b029
-  12-18 06:51  dalzielloureiro         [SUKSES]  +5 FLOP  | 1857s
-      bukti: https://testnet.flopscan.io/transactions/0x0a85cb7c0c38299a217e4b88894c2d17f3955e6dfab41c0510fcfda45937f31f
