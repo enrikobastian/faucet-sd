@@ -1,10 +1,16 @@
-FAUCET6 | update 2026-12-20 00:45:47
-total wallet: 1000 | klaim OK: 265 | gagal: 82 | FLOP masuk: 1325.00 | hari ini: 57 OK
+FAUCET6 | update 2026-12-20 00:48:04
+total wallet: 1000 | klaim OK: 267 | gagal: 84 | FLOP masuk: 1335.00 | hari ini: 59 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:47  iuliiagovi              [GAGAL]  maks percobaan  | 1118s
+  12-20 00:47  cagneyhettner           [SUKSES]  +5 FLOP  | 540s
+      bukti: https://testnet.flopscan.io/transactions/0x312817bc71eff17ecfdd296080dc511b0961c7f0f59a7ae7dc49e9227b6995fb
+  12-20 00:46  darleenyaygir           [SUKSES]  +5 FLOP  | 411s
+      bukti: https://testnet.flopscan.io/transactions/0xa12c7c388fd24e5831a267372bdbd16558ca1b312dc924952c10118330ded63d
+  12-20 00:45  warminskoarroyo         [GAGAL]  maks percobaan  | 644s
   12-20 00:45  roupakasderbal          [SUKSES]  +5 FLOP  | 206s
       bukti: https://testnet.flopscan.io/transactions/0x4ebfe51a33e2ae5defc41cd9b13d5008ab2c27687d5274f84cf817097f5cc432
   12-20 00:45  oleksandrrespublika     [SUKSES]  +5 FLOP  | 143s
