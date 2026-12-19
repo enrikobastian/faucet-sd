@@ -1,8 +1,13 @@
-FAUCET6 | update 2026-12-20 00:04:26
-total wallet: 1000 | klaim OK: 208 | gagal: 39 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET6 | update 2026-12-20 00:07:30
+total wallet: 1000 | klaim OK: 209 | gagal: 40 | FLOP masuk: 1045.00 | hari ini: 1 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
+
+--- 2026-12-20 ----------------------------------------------
+  12-20 00:05  arsenakebouillon        [SUKSES]  +5 FLOP  | 243s
+      bukti: https://testnet.flopscan.io/transactions/0xea141b4b1cb078775829bd7c304b801247928a8b3571c10bc02cd4d18b3f4c0d
+  12-20 00:04  tayyipanatole           [GAGAL]  maks percobaan  | 207s
 
 --- 2026-12-18 ----------------------------------------------
   12-18 12:46  arguagri                [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 868s
@@ -129,7 +134,3 @@ terbaru di atas | bukti = tautan FLOPScan
       bukti: https://testnet.flopscan.io/transactions/0xcc6dd9903343eb272ca1013d65a48c884a389fa757b3279ccada98d483c5898c
   12-17 20:53  falconmercer            [SUKSES]  +5 FLOP  | 293s
       bukti: https://testnet.flopscan.io/transactions/0xa794be7ef305a74e37117591ea327f3c6b73a689dcb18bcc199969dc2bf272d6
-  12-17 20:51  directorutama           [SUKSES]  +5 FLOP  | 2179s
-      bukti: https://testnet.flopscan.io/transactions/0x2f6f11f37721f28b5a3f6cabc3849925d451e07f34fd4294c2fe7daad3bb8a27
-  12-17 20:48  vanguardbishop          [SUKSES]  +5 FLOP  | 487s
-      bukti: https://testnet.flopscan.io/transactions/0xc75d690bf77414f48a25fe5d91d530797d0b881ddbe8f0efeb69ba805926711c
