@@ -1,22 +1,30 @@
-GUDANG FAUCET | update 2026-12-20 01:41:11
-11 folder | 11000 wallet | klaim OK: 1336 | gagal: 3056 | FLOP masuk: 6710
+GUDANG FAUCET | update 2026-12-20 01:41:51
+11 folder | 11000 wallet | klaim OK: 1337 | gagal: 3062 | FLOP masuk: 6715
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet      OK   gagal    FLOP  tautan
 faucet1       1000     246    1431    1260  https://github.com/enrikobastian/faucet-sd/blob/main/faucet1/FAUCET1.txt
-faucet2       1000     220    1259    1100  https://github.com/enrikobastian/faucet-sd/blob/main/faucet2/FAUCET2.txt
+faucet2       1000     220    1262    1100  https://github.com/enrikobastian/faucet-sd/blob/main/faucet2/FAUCET2.txt
 faucet3       1000      90      44     450  https://github.com/enrikobastian/faucet-sd/blob/main/faucet3/FAUCET3.txt
 faucet4       1000     101      58     505  https://github.com/enrikobastian/faucet-sd/blob/main/faucet4/FAUCET4.txt
 faucet5       1000      69      43     345  https://github.com/enrikobastian/faucet-sd/blob/main/faucet5/FAUCET5.txt
-faucet6       1000     333     134    1665  https://github.com/enrikobastian/faucet-sd/blob/main/faucet6/FAUCET6.txt
+faucet6       1000     334     136    1670  https://github.com/enrikobastian/faucet-sd/blob/main/faucet6/FAUCET6.txt
 faucet7       1000      18      11      90  https://github.com/enrikobastian/faucet-sd/blob/main/faucet7/FAUCET7.txt
 faucet8       1000       0       0       0  https://github.com/enrikobastian/faucet-sd/blob/main/faucet8/FAUCET8.txt
 faucet9       1000       0       0       0  https://github.com/enrikobastian/faucet-sd/blob/main/faucet9/FAUCET9.txt
 faucet10      1000       0       0       0  https://github.com/enrikobastian/faucet-sd/blob/main/faucet10/FAUCET10.txt
-faucet11      1000     259      76    1295  https://github.com/enrikobastian/faucet-sd/blob/main/faucet11/FAUCET11.txt
+faucet11      1000     259      77    1295  https://github.com/enrikobastian/faucet-sd/blob/main/faucet11/FAUCET11.txt
 
 === KLAIM TERAKHIR (40 terbaru, semua folder) ===
+  12-20 01:41  hylurstara              [GAGAL]  … try 13: the faucet is busy (capacity full);   | sumber: faucet2
+  12-20 01:41  umanetsadelakun         [SUKSES]  Faucet accepted: 5 FLOP (tx 0x9bdff5d5b57378a2  | sumber: faucet6
+      bukti: https://testnet.flopscan.io/transactions/0x9bdff5d5b57378a25d827db78262ace4f88371a4395915a6139f24d1ac83dca2
+  12-20 01:41  jangshungaurica         [GAGAL]  maks percobaan  | sumber: faucet6
+  12-20 01:41  kabardianphungula       [GAGAL]  maks percobaan  | sumber: faucet11
+  12-20 01:41  dagfinnurrchtkr         [GAGAL]  maks percobaan  | sumber: faucet6
+  12-20 01:41  agrvaalnambikuara       [GAGAL]  maks percobaan  | sumber: faucet2
+  12-20 01:41  fadelndwandwe           [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
   12-20 01:41  yhyalzhaba              [GAGAL]  maks percobaan  | sumber: faucet6
   12-20 01:40  tagizadkepkiriwat       [GAGAL]  … try 5: the faucet is busy (capacity full); a  | sumber: faucet11
   12-20 01:40  aramazdbonte            [GAGAL]  maks percobaan  | sumber: faucet6
@@ -52,13 +60,3 @@ faucet11      1000     259      76    1295  https://github.com/enrikobastian/fau
   12-20 01:39  kimothozeglina          [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
   12-20 01:38  lazdijaimargarite       [SUKSES]  Faucet accepted: 5 FLOP (tx 0xc2f4248932a703b4  | sumber: faucet11
       bukti: https://testnet.flopscan.io/transactions/0xc2f4248932a703b44fe2c7305e00f9501e318e111fa6853bf844ffe19eac69ba
-  12-20 01:38  minufiyahlangosh        [SUKSES]  Faucet accepted: 5 FLOP (tx 0xc2f4248932a703b4  | sumber: faucet11
-      bukti: https://testnet.flopscan.io/transactions/0xc2f4248932a703b44fe2c7305e00f9501e318e111fa6853bf844ffe19eac69ba
-  12-20 01:38  akaselemmarzic          [GAGAL]  … try 8: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-20 01:38  caucanotburga           [SUKSES]  Faucet accepted: 5 FLOP (tx 0x1c7c3fe7802ed7ec  | sumber: faucet6
-      bukti: https://testnet.flopscan.io/transactions/0x1c7c3fe7802ed7ec600c2c9c08daa26a6ee86d4fb6aaefa8d15d9ec16835d39c
-  12-20 01:38  mhmdmynnodanga          [GAGAL]  … try 6: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-20 01:38  bogdanovwilayah         [GAGAL]  maks percobaan  | sumber: faucet6
-  12-20 01:37  caitiginsvaatii         [GAGAL]  HTTP 502 | The faucet's answer is unclear (Fau  | sumber: faucet2
-  12-20 01:37  chloiemekhala           [SUKSES]  Faucet accepted: 5 FLOP (tx 0x46a7ba459e41cbf6  | sumber: faucet6
-      bukti: https://testnet.flopscan.io/transactions/0x46a7ba459e41cbf61d83b6013dc9e08d28dde579d20463cc54f5eb5c163b05f7
