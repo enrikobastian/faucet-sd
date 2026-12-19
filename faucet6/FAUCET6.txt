@@ -1,10 +1,15 @@
-FAUCET6 | update 2026-12-20 00:37:01
-total wallet: 1000 | klaim OK: 248 | gagal: 73 | FLOP masuk: 1240.00 | hari ini: 40 OK
+FAUCET6 | update 2026-12-20 00:39:14
+total wallet: 1000 | klaim OK: 249 | gagal: 76 | FLOP masuk: 1245.00 | hari ini: 41 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet6
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-20 ----------------------------------------------
+  12-20 00:38  yeronggokbudun          [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 258s
+  12-20 00:38  takatifugaoual          [SUKSES]  +5 FLOP  | 1139s
+      bukti: https://testnet.flopscan.io/transactions/0x24da88b4caeccdcabc8bc0fef93d362d7377170025cc7a863fb9311e484921cc
+  12-20 00:37  walletsigurpall         [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 319s
+  12-20 00:37  hundiskoyukon           [GAGAL]  … try 11: the faucet is busy (capacity full); about 7 more minutes...  | 765s
   12-20 00:36  goffinetgafraigh        [GAGAL]  maks percobaan  | 27s
   12-20 00:36  khatriblowick           [SUKSES]  +5 FLOP  | 819s
       bukti: https://testnet.flopscan.io/transactions/0xdc4eb99b48385e8cf994ddf22d637dce2171492196f0bfcac0ba879321778bfb
@@ -123,7 +128,3 @@ terbaru di atas | bukti = tautan FLOPScan
 --- 2026-12-18 ----------------------------------------------
   12-18 12:46  arguagri                [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 868s
   12-18 12:46  ketumlappas             [GAGAL]  … try 1: the faucet is busy (capacity full); about 29 more minutes...  | 804s
-  12-18 12:34  gwandaraphnnindr        [GAGAL]  … try 6: the faucet is busy (capacity full); about 25 more minutes...  | 998s
-  12-18 12:32  mkhlwfzuzemberk         [GAGAL]  … try 5: the faucet is busy (capacity full); about 25 more minutes...  | 1004s
-  12-18 12:31  barraqmoletai           [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 2583s
-  12-18 12:06  kaninuwabeate           [GAGAL]  … try 2: the faucet is busy (capacity full); about 28 more minutes...  | 958s
