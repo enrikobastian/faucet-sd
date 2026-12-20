@@ -1,218 +1,218 @@
-FAUCET1 | update 2026-12-19 19:03:24
-total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5038.30
+FAUCET1 | update 2026-12-20 17:02:55
+total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5063.83
 sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 === CLAIM TERAKHIR (30 terbaru + 3 terbaru tiap folder) ====
 
-12-19 19:03  sherlocksoucy  [GAGAL]
-  wallet : 5FnnGh33E4...q3excE
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 172s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:02  nphntanguita  [GAGAL]
-  wallet : 5DZWdsuaoE...FAQYmJ
+12-20 13:07  daniquewaritai  [GAGAL]
+  wallet : 5E2kZnLX35...VBXjSM
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 65s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 19:02  kmbojasilayeva  [GAGAL]
-  wallet : 5Ee2nAvDvn...8dMHG3
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : maks percobaan | 1140s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:02  ghunnakouroussa  [GAGAL]
-  wallet : 5FqU9J1dWS...Ko2jMV
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 16 more m | 346s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:02  anubhbnarkis  [GAGAL]
-  wallet : 5Dt3KHL8sZ...EdnPhA
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 57s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 19:02  ahaljovanovic  [GAGAL]
-  wallet : 5CaX9jHxCS...3Fwm1w
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 49s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 19:02  spueukamene  [GAGAL]
-  wallet : 5FToAbSqH6...XEbJxs
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 12: the faucet is busy (capacity full); about 5 more m | 927s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:02  gilbertmahdiev  [GAGAL]
-  wallet : 5G5Xw3Dng1...s4W1FG
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 176s
+  hasil  : tidak ada jawaban (akan retry) | 40209s
   saldo  : 3.47 FLOP (sekarang, dari chain)
 
-12-19 19:01  ceirisckobielska  [GAGAL]
-  wallet : 5CNSa7eX2k...P4ygLi
+12-20 13:07  bahloulpovilas  [GAGAL]
+  wallet : 5DiASmMw17...pbZ23e
   folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 266s
+  hasil  : tidak ada jawaban (akan retry) | 40054s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 19:01  pamonasubrmnnym  [GAGAL]
-  wallet : 5HVuSht1Jf...g2GPFZ
+12-20 13:07  arniejasmijn  [GAGAL]
+  wallet : 5FqLJUDFa2...X6Rn4V
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40297s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  apinistopoiyo  [GAGAL]
+  wallet : 5GETfQXRzT...FENnL2
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40060s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  subaahubumbita  [GAGAL]
+  wallet : 5CaLfCEuhi...6rjTBP
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40114s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  nounureessaa  [GAGAL]
+  wallet : 5EZfGUkz4P...yb1zAX
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40126s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  zenagrizzo  [GAGAL]
+  wallet : 5CuzmE5VK1...L3Vqf2
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 55s
-  saldo  : 0 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 40117s
+  saldo  : 2.83 FLOP (sekarang, dari chain)
 
-12-19 19:01  collinescontina  [GAGAL]
-  wallet : 5H1Kzt4ays...UCHvP4
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 4: the faucet is busy (capacity full); about 14 more m | 517s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:01  hylurstara  [GAGAL]
-  wallet : 5EMsNStoRq...rmuJBK
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 417s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:01  laidhighillyrian  [GAGAL]
-  wallet : 5Ea5zgQzZA...gvgaW7
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 5: the faucet is busy (capacity full); about 13 more m | 520s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 19:01  wellensboikin  [GAGAL]
-  wallet : 5GsLV5F6up...DCVSNg
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 34s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 19:01  fgnycetnaa  [GAGAL]
-  wallet : 5D7F6akoje...cvB7UD
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 35s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 19:01  veyslliiliyah  [GAGAL]
+12-20 13:07  veyslliiliyah  [GAGAL]
   wallet : 5FjtH33uQd...MhBLbi
   folder : faucet1
   jenis  : grant faucet
-  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 251s
+  hasil  : tidak ada jawaban (akan retry) | 40310s
   saldo  : 3.47 FLOP (sekarang, dari chain)
 
-12-19 19:01  barkahsalumets  [GAGAL]
-  wallet : 5ERAjzBu1M...P848uW
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 9: the faucet is busy (capacity full); about 9 more mi | 606s
-  saldo  : 3.47 FLOP (sekarang, dari chain)
-
-12-19 19:00  bhainingivalds  [GAGAL]
-  wallet : 5CSL5zLw7n...bcaX88
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 72s
-  saldo  : 3.47 FLOP (sekarang, dari chain)
-
-12-19 19:00  figuerasdravshh  [GAGAL]
-  wallet : 5CCbyEqL2D...bDGkJM
+12-20 13:07  patroklosnttraaj  [GAGAL]
+  wallet : 5CXmsmsimQ...KHLqpG
   folder : faucet2
   jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 67s
+  hasil  : tidak ada jawaban (akan retry) | 40932s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 18:59  guntaivrhovec  [GAGAL]
-  wallet : 5FhzG7aJtA...CZbNni
+12-20 13:07  nphntanguita  [GAGAL]
+  wallet : 5DZWdsuaoE...FAQYmJ
   folder : faucet1
   jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 16 more m | 284s
-  saldo  : 2.81 FLOP (sekarang, dari chain)
-
-12-19 18:59  wynantsmunsee  [GAGAL]
-  wallet : 5GgQwLh7xe...ia4Dh7
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 427s
-  saldo  : 2.82 FLOP (sekarang, dari chain)
-
-12-19 18:59  creusesohret  [GAGAL]
-  wallet : 5G4Kj63ddU...wpMKzf
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 38s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 18:59  nyankoleheryanto  [GAGAL]
-  wallet : 5F7PgtydDR...ofHuBd
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 10: the faucet is busy (capacity full); about 7 more m | 754s
-  saldo  : 3.06 FLOP (sekarang, dari chain)
-
-12-19 18:59  ahaljovanovic  [GAGAL]
-  wallet : 5CaX9jHxCS...3Fwm1w
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 43s
+  hasil  : tidak ada jawaban (akan retry) | 40040s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 18:59  federacijaorlena  [GAGAL]
-  wallet : 5GomijJHa2...rFApdd
-  folder : faucet1
+12-20 13:07  marganyabascal  [GAGAL]
+  wallet : 5Ff3wGdWRr...EvjwMK
+  folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 11: the faucet is busy (capacity full); about 8 more m | 666s
-  saldo  : 3.47 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 40054s
+  saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 18:59  anubhbnarkis  [GAGAL]
+12-20 13:07  magutshwatosoune  [GAGAL]
+  wallet : 5FTVnNxbQ1...nycUxB
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40053s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  celsoalambana  [GAGAL]
+  wallet : 5EhidySNxg...z2jtZS
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40137s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  berakoukocevar  [GAGAL]
+  wallet : 5EHPH4bM8b...gSDrsM
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40098s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-20 13:07  anubhbnarkis  [GAGAL]
   wallet : 5Dt3KHL8sZ...EdnPhA
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 51s
+  hasil  : tidak ada jawaban (akan retry) | 40063s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 18:59  fuzaylovmubarak  [GAGAL]
-  wallet : 5DRix1dTyM...ngQeBV
+12-20 13:07  mhmdmynnodanga  [GAGAL]
+  wallet : 5GK7Y5zFsq...FrEVpv
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 40s
-  saldo  : 0 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 40450s
+  saldo  : 2.8 FLOP (sekarang, dari chain)
 
-12-19 18:59  masadiitglukeria  [GAGAL]
-  wallet : 5Em5fvDn4W...qCw63k
+12-20 13:07  laylahchayahuita  [GAGAL]
+  wallet : 5EsxgDp93m...zSCvgp
   folder : faucet2
   jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 183s
+  hasil  : tidak ada jawaban (akan retry) | 40561s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 18:58  fgnycetnaa  [GAGAL]
-  wallet : 5D7F6akoje...cvB7UD
+12-20 13:07  kuswoyoquirke  [GAGAL]
+  wallet : 5DNQp2FTJN...NDqRi4
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40474s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  kucerafabrizia  [GAGAL]
+  wallet : 5Gx8Sydnko...X5ofv5
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 51s
+  hasil  : tidak ada jawaban (akan retry) | 40116s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 18:58  cierraohickey  [GAGAL]
-  wallet : 5Fh5EGjHua...MW28Cm
+12-20 13:07  kinalaknasmolders  [GAGAL]
+  wallet : 5Cff3ToaaR...rAdR1z
   folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 18 more m | 189s
+  hasil  : tidak ada jawaban (akan retry) | 40031s
   saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  johannahodriscoll  [GAGAL]
+  wallet : 5GeszFjDwM...fj4Ej9
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40851s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  jakaylathwala  [GAGAL]
+  wallet : 5FCVa21ofv...QNE18i
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40660s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  hartnettnomasonto  [GAGAL]
+  wallet : 5C8wYeTnk1...3yzPbU
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40328s
+  saldo  : 2.8 FLOP (sekarang, dari chain)
+
+12-20 13:07  federacijaorlena  [GAGAL]
+  wallet : 5GomijJHa2...rFApdd
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 41020s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-20 13:07  deltajoppe  [GAGAL]
+  wallet : 5D7RdPN3fQ...YTonJR
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40031s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 13:07  bhainingivalds  [GAGAL]
+  wallet : 5CSL5zLw7n...bcaX88
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40830s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-20 13:07  badullajaruwan  [GAGAL]
+  wallet : 5E58RHFsUF...CV752D
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 40016s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-20 02:00  likilahuttunen  [GAGAL]
+  wallet : 5HTdC39XG4...bJ545q
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 329s
+  saldo  : 2.89 FLOP (sekarang, dari chain)
+
+12-20 02:00  romulbhubneshr  [GAGAL]
+  wallet : 5DMK2eBivZ...MXC14U
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 4: the faucet is busy (capacity full); about 14 more m | 571s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-20 02:00  guntaivrhovec  [GAGAL]
+  wallet : 5FhzG7aJtA...CZbNni
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 13: the faucet is busy (capacity full); about 5 more m | 1056s
+  saldo  : 2.81 FLOP (sekarang, dari chain)
 
 12-18 12:54  balqaprshaant  [SUKSES]
   wallet : 5CfuBEx4w9...dKc2An
@@ -262,35 +262,38 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 === STOK MODAL (saldo >= 3 FLOP) ====
 
+--- 2026-12-20 ------------------------------
+  no  jam       wallet                     saldo  alamat
+ 980  01:54:40  gilbertmahdiev             12.03  5G5Xw3Dng1...s4W1FG
+ 979  01:12:01  nyankoleheryanto           11.61  5F7PgtydDR...ofHuBd
+
 --- 2026-12-19 ------------------------------
   no  jam       wallet                     saldo  alamat
- 980  17:29:57  bontokdoibhilin            13.56  5G7L9Uwv6n...j1JDtd
- 979  16:16:38  macartbudaqli              13.55  5Fjt5RW3bt...Lq7M6E
- 978  11:19:23  siihraachkorede            13.56  5Fjf3NqFrR...GC3i6e
- 977  11:05:14  ilariesbarbaro             13.55  5HVqfUZd8t...eqXNzD
- 976  11:02:48  sarvarkandahar             13.44  5F93iKQGmJ...exDNpd
- 975  04:49:53  veracruzsbuhi              13.05  5FPA1NnqL7...N7BMQm
- 974  04:39:05  olgertsthakali             13.56  5Euh2XtkCw...9vs72S
- 973  04:32:57  dotyalijanneth             13.56  5D1pkq6pTo...wbRumi
- 972  01:59:21  sonagavessie               13.55  5CcDdaytyt...GmrnTZ
- 971  01:57:52  ubbisonikaa                13.57  5Ek3sveuda...RX1mrY
- 970  01:23:21  agaliotesvelandia          13.55  5HonKVYXNc...bQAHXJ
- 969  00:37:44  kaohsiungjesika            10.27  5DvPda2Qk5...ncL14J
+ 978  17:29:57  bontokdoibhilin            13.56  5G7L9Uwv6n...j1JDtd
+ 977  16:16:38  macartbudaqli              13.55  5Fjt5RW3bt...Lq7M6E
+ 976  11:19:23  siihraachkorede            13.56  5Fjf3NqFrR...GC3i6e
+ 975  11:05:14  ilariesbarbaro             13.55  5HVqfUZd8t...eqXNzD
+ 974  11:02:48  sarvarkandahar             13.44  5F93iKQGmJ...exDNpd
+ 973  04:49:53  veracruzsbuhi              13.05  5FPA1NnqL7...N7BMQm
+ 972  04:39:05  olgertsthakali             13.56  5Euh2XtkCw...9vs72S
+ 971  04:32:57  dotyalijanneth             13.56  5D1pkq6pTo...wbRumi
+ 970  01:59:21  sonagavessie               13.55  5CcDdaytyt...GmrnTZ
+ 969  01:57:52  ubbisonikaa                13.57  5Ek3sveuda...RX1mrY
+ 968  01:23:21  agaliotesvelandia          13.55  5HonKVYXNc...bQAHXJ
+ 967  00:37:44  kaohsiungjesika             5.22  5DvPda2Qk5...ncL14J
 
 --- 2026-12-18 ------------------------------
   no  jam       wallet                     saldo  alamat
- 968  23:24:53  beppehsnov                  5.00  5FW6NVXR2T...CFduq4
- 967  23:23:00  ruundaakrnnaa               5.00  5D4w8HLnhp...eDRRnw
- 966  23:22:45  heochaidhtivadar            5.00  5EPd7mAhis...iQEo6K
- 965  23:22:31  tilinnnuvn                 12.17  5Co8jHsefq...6GQ5kp
- 964  23:21:26  junkeniatsenko              5.00  5DV3B5nAhu...8bhAmf
- 963  23:20:36  despoinajonghe              5.00  5GizwLdDcS...ej6AzM
- 962  23:20:12  gilbertmahdiev              3.47  5G5Xw3Dng1...s4W1FG
- 961  23:19:20  trelawnypalombi             5.00  5HpTnRhTts...TPCRdV
- 960  23:18:06  ulvikaskaoute               5.00  5GvcbwHtjD...b7W7uz
- 959  23:15:48  duhwasjoerd                 5.00  5Do7ABwmHp...3bALpU
- 958  23:15:42  bjarturnakame               5.00  5EcViiuq7H...APHfeE
- 957  23:15:27  nyankoleheryanto            3.06  5F7PgtydDR...ofHuBd
+ 966  23:24:53  beppehsnov                  5.00  5FW6NVXR2T...CFduq4
+ 965  23:23:00  ruundaakrnnaa               5.00  5D4w8HLnhp...eDRRnw
+ 964  23:22:45  heochaidhtivadar            5.00  5EPd7mAhis...iQEo6K
+ 963  23:22:31  tilinnnuvn                 12.17  5Co8jHsefq...6GQ5kp
+ 962  23:21:26  junkeniatsenko              5.00  5DV3B5nAhu...8bhAmf
+ 961  23:20:36  despoinajonghe              5.00  5GizwLdDcS...ej6AzM
+ 960  23:19:20  trelawnypalombi             5.00  5HpTnRhTts...TPCRdV
+ 959  23:18:06  ulvikaskaoute               5.00  5GvcbwHtjD...b7W7uz
+ 958  23:15:48  duhwasjoerd                 5.00  5Do7ABwmHp...3bALpU
+ 957  23:15:42  bjarturnakame               5.00  5EcViiuq7H...APHfeE
  956  23:15:22  fliegnerronal               5.00  5DAmBSLWdU...qNawL5
  955  23:15:19  federacijaorlena            3.47  5GomijJHa2...rFApdd
  954  23:14:31  axelleboucle                5.00  5Ginis7HtU...x3bP8V
@@ -299,7 +302,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
  951  23:10:50  nilphamarifajimi            5.00  5H5vvVzFNK...1x15AH
  950  23:10:44  viljandimilorad             5.00  5DsDPfduwq...L7jGMf
  949  23:10:36  bathmolchanov               5.00  5Ghu2To9Pn...HAbpBU
- 948  23:10:35  penolesudyati               5.00  5DaY8L7qB5...rwBX4m
+ 948  23:10:35  penolesudyati               3.47  5DaY8L7qB5...rwBX4m
  947  23:10:09  lozerelklgsy                5.00  5ChRqSvfaA...GQ23mn
  946  23:09:11  coineoillulankov            5.00  5CYWyAo99R...hE5fUY
  945  23:08:59  hearbhardakebu              5.00  5DMSTmKK2C...FWZLQJ
@@ -1251,5 +1254,5 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
    5  -         schloglcandida              5.00  5H3YzMPYQU...jzH2au
    4  -         mansouriraynaud             5.00  5DsowV92wT...7Q7Enr
    3  -         lizzieidlib                 5.00  5DAnEA8Pzm...iFxYRy
-   2  -         kabutraelcy                 5.00  5FEhSKvzUH...u9mxNd
+   2  -         kabutraelcy                20.00  5FEhSKvzUH...u9mxNd
    1  -         bhaiteirgirawa              5.00  5DFe6R9Zns...28DGjR
